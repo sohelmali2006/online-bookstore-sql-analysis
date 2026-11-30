@@ -70,7 +70,7 @@ online-bookstore-sql-analysis/
 │   └── Order_Id.csv
 │
 ├── SQL_Queries/
-│   └── bookstore_analysis.sql
+│   └── Project SQL on online Book Store.sql
 │
 ├── Report/
 │   └── Online_Book_Store_SQL_Project_Report.pdf
